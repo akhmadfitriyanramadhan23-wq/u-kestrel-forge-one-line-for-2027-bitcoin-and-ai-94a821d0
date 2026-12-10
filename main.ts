@@ -1,3 +1,5 @@
+// One Line for 2027: Bitcoin and AI — entry writer (Node 22 stdlib).
+// Writes the 2027 Bitcoin + AI call to /output/entry.txt.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
